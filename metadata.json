@@ -1,0 +1,8 @@
+{
+  "name": "Studio Barber AJC",
+  "description": "Sistema de gestión integral y portal de reservas online para Studio Barber AJC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
